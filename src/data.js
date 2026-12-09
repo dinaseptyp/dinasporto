@@ -18,107 +18,139 @@ import Tools9 from "/assets/tools/nodejs.png";
 import Tools10 from "/assets/tools/github.png";
 import Tools11 from "/assets/tools/canva.png";
 import Tools12 from "/assets/tools/figma.png";
+import Tools15 from "/assets/tools/swift.png";
+import Tools16 from "/assets/tools/swiftui.png";
+import Tools17 from "/assets/tools/xcode.png";
+import Tools18 from "/assets/tools/swift-testing.png";
 
 export const listTools = [
   {
-    id: 1,
-    gambar: Tools1,
-    nama: "Visual Studio Code",
-    ket: "Code Editor",
+    id: 15,
+    gambar: Tools15,
+    nama: "Swift",
+    ket: "iOS Programming Language",
     dad: "100",
   },
   {
-    id: 2,
-    gambar: Tools2,
-    nama: "PHP",
-    ket: "Backend Development",
+    id: 16,
+    gambar: Tools16,
+    nama: "SwiftUI",
+    ket: "iOS Application UI",
     dad: "200",
   },
   {
-    id: 3,
-    gambar: Tools3,
-    nama: "Laravel",
-    ket: "Backend Framework",
+    id: 17,
+    gambar: Tools17,
+    nama: "Xcode",
+    ket: "iOS Development & Debugging",
     dad: "300",
   },
   {
-    id: 4,
-    gambar: Tools4,
-    nama: "React JS",
-    ket: "Frontend Framework",
+    id: 18,
+    gambar: Tools18,
+    nama: "Swift Testing",
+    ket: "Application Testing",
     dad: "400",
-  },
-  {
-    id: 5,
-    gambar: Tools5,
-    nama: "Tailwind CSS",
-    ket: "CSS Framework",
-    dad: "500",
-  },
-  {
-    id: 6,
-    gambar: Tools6,
-    nama: "Bootstrap",
-    ket: "CSS Framework",
-    dad: "600",
-  },
-  {
-    id: 7,
-    gambar: Tools7,
-    nama: "Javascript",
-    ket: "Programming Language",
-    dad: "700",
-  },
-  {
-    id: 8,
-    gambar: Tools8,
-    nama: "Next JS",
-    ket: "React Framework",
-    dad: "800",
-  },
-  {
-    id: 9,
-    gambar: Tools9,
-    nama: "Node JS",
-    ket: "JS Runtime",
-    dad: "900",
-  },
-  {
-    id: 10,
-    gambar: Tools10,
-    nama: "Github",
-    ket: "Version Control",
-    dad: "1000",
-  },
-  {
-    id: 11,
-    gambar: Tools11,
-    nama: "Canva",
-    ket: "Design Tool",
-    dad: "1100",
   },
   {
     id: 12,
     gambar: Tools12,
     nama: "Figma",
-    ket: "UI/UX Design Tool",
-    dad: "1200",
+    ket: "Interface Design & Prototyping",
+    dad: "100",
   },
   {
-    id: 13,
-    gambar:
-      "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg",
-    nama: "Postman",
-    ket: "API Testing Tool",
-    dad: "1300",
+    id: 10,
+    gambar: Tools10,
+    nama: "GitHub",
+    ket: "Code Hosting & Collaboration",
+    dad: "200",
+  },
+  {
+    id: 1,
+    gambar: Tools1,
+    nama: "Visual Studio Code",
+    ket: "Code Editor",
+    dad: "300",
+  },
+  {
+    id: 7,
+    gambar: Tools7,
+    nama: "JavaScript",
+    ket: "Programming Language",
+    dad: "400",
+  },
+  {
+    id: 4,
+    gambar: Tools4,
+    nama: "React",
+    ket: "UI Library",
+    dad: "100",
+  },
+  {
+    id: 8,
+    gambar: Tools8,
+    nama: "Next.js",
+    ket: "React Framework",
+    dad: "200",
+  },
+  {
+    id: 9,
+    gambar: Tools9,
+    nama: "Node.js",
+    ket: "JavaScript Runtime",
+    dad: "300",
+  },
+  {
+    id: 2,
+    gambar: Tools2,
+    nama: "PHP",
+    ket: "Backend Programming Language",
+    dad: "400",
+  },
+  {
+    id: 3,
+    gambar: Tools3,
+    nama: "Laravel",
+    ket: "PHP Web Framework",
+    dad: "100",
   },
   {
     id: 14,
     gambar:
       "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg",
     nama: "MySQL",
-    ket: "Database",
-    dad: "1400",
+    ket: "Relational Database",
+    dad: "200",
+  },
+  {
+    id: 13,
+    gambar:
+      "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg",
+    nama: "Postman",
+    ket: "API Testing",
+    dad: "300",
+  },
+  {
+    id: 5,
+    gambar: Tools5,
+    nama: "Tailwind CSS",
+    ket: "CSS Framework",
+    dad: "400",
+  },
+  {
+    id: 6,
+    gambar: Tools6,
+    nama: "Bootstrap",
+    ket: "CSS Framework",
+    dad: "100",
+  },
+  {
+    id: 11,
+    gambar: Tools11,
+    nama: "Canva",
+    ket: "Visual Communication",
+    dad: "200",
   },
 ];
 
@@ -128,8 +160,94 @@ import Proyek3 from "/assets/proyek/project3.jpg";
 import Proyek4 from "/assets/proyek/project4.jpg";
 import Proyek5 from "/assets/proyek/project5.jpg";
 import Proyek6 from "/assets/proyek/project6.jpg";
+import Proyek7 from "/assets/proyek/project7.jpg";
+import Proyek8 from "/assets/proyek/kataku_project.jpg";
+import Proyek9 from "/assets/proyek/strumme_project.jpg";
 
 export const listProyek = [
+  {
+    id: 7,
+    gambar: Proyek7,
+    nama: "Beansight",
+    demo: "https://apps.apple.com/id/app/beansight/id6829648292",
+    desk: "An AI-powered iOS app that helps coffee sellers and buyers inspect green coffee beans together, making quality assessment more transparent.",
+    desk2:
+      "When buyers cannot inspect coffee in person, photos and quality claims can leave a gap in trust. Beansight brings sellers and buyers into a live video inspection with shared visual analysis. I conducted user interviews and observations, defined product requirements, and developed SwiftUI inspection guides, buyer-facing screens, call controls, and PDF report export. The app connects computer vision with a shared quality assessment experience to support more informed coffee trading and export discussions.",
+    role: "Software Developer | iOS & Product Research",
+    date: "2026",
+    tools: ["Swift", "SwiftUI", "Vision", "Core ML", "LiveKit", "Swift Testing"],
+    details: [
+      "Research: Conducted user interviews and observations to understand the trust gap between coffee sellers and buyers, then translated findings into product requirements.",
+      "Product development: Built inspection guides and buyer observation screens to make the shared assessment process easier to follow.",
+      "Software development: Implemented and refined call controls, screen transitions, inspection results, and PDF report export in SwiftUI.",
+      "Technology exploration: Used the app's Vision and Core ML results to present bean counts and defect summaries within the LiveKit inspection workflow.",
+      "Iteration: Refined interface copy and interaction behaviour, and added automated checks for inspection flows.",
+      "Outcome: Developed a working iOS inspection experience that gives both parties shared visual evidence for discussing quality. Analysis provides estimates for manual review, rather than formal grading or export certification.",
+    ],
+    features: [
+      "Live video inspection between coffee sellers and buyers",
+      "On-device green coffee bean detection and defect analysis",
+      "Shared detection overlays, bean counts, and quality estimates",
+      "Guidance for sample positioning, lighting, and inspection setup",
+      "Inspection results and PDF quality-report export",
+    ],
+    dad: "200",
+  },
+  {
+    id: 8,
+    gambar: Proyek8,
+    nama: "KATAKU",
+    demo: "https://apps.apple.com/id/app/kataku/id6805430550",
+    desk: "An iOS vocabulary-learning app that combines organised flashcards, spoken recall, and scheduled review to support repeated practice.",
+    desk2:
+      "Learning vocabulary involves organising new words, practising recall, and knowing when to revisit them. KATAKU brings these activities into an Indonesian-language learning app with FSRS-6 review scheduling, on-device spoken recall, and sentence correction. I conducted user interviews and observations, defined requirements, and built the onboarding flow, new-card summary, and reusable learning interface components. My work focused on helping learners understand the practice routine and move from creating words to reviewing them.",
+    role: "Software Developer | iOS & Product Research",
+    date: "2026",
+    tools: ["Swift", "SwiftUI", "SwiftData", "Core ML", "WhisperKit"],
+    details: [
+      "Research: Conducted user interviews and observations, then formulated requirements for the learning experience.",
+      "Product development: Translated the practice routine into onboarding that explains word collections, adding words, spoken practice, self-rating, and progress.",
+      "Software development: Built the SwiftUI welcome and onboarding flow, first-use guidance, and a summary screen for newly created flashcards.",
+      "Interface implementation: Developed reusable learning components and aligned typography, colours, and interaction states across card and progress screens.",
+      "Project stack: The team-built app uses SwiftData for local learning records, WhisperKit for Indonesian spoken recall, and Core ML for sentence correction. My implementation focused on onboarding and the learning interface.",
+      "Outcome: Delivered working onboarding and card-summary flows that connect user requirements with the app's learning routine. Spoken recall provides a temporary caption for self-review, rather than an automatic pronunciation score.",
+    ],
+    features: [
+      "Vocabulary collections and flashcard creation",
+      "FSRS-6 spaced repetition and self-rated review sessions",
+      "On-device Indonesian spoken recall with temporary captions",
+      "On-device sentence correction",
+      "Learning progress and review activity",
+      "Guided onboarding and new-card summaries",
+    ],
+    dad: "300",
+  },
+  {
+    id: 9,
+    gambar: Proyek9,
+    nama: "StrumMe",
+    desk: "An iOS app exploring how hand gestures can turn guitar chord and strumming practice into an interactive camera-based experience.",
+    desk2:
+      "StrumMe explores hand movements as controls for learning and experimenting with guitar sounds. I built the camera preview and hand-pose manager using Apple's Vision framework, then implemented strumming interactions and left-hand support. Working in SwiftUI, I also adapted the experience for landscape use and refined the landing screen and guidance. The app connects recognised gestures with chord and audio feedback, and was uploaded to TestFlight.",
+    role: "Software Developer | iOS & Computer Vision",
+    date: "2026",
+    tools: ["Swift", "SwiftUI", "Vision", "AVFoundation"],
+    details: [
+      "Approach: Explored how Vision hand-pose detection could map real-world hand movements to chord selection and strumming interactions.",
+      "Software development: Built the camera preview and hand-pose manager, then added strumming behaviour and left-hand support.",
+      "Interaction design: Connected gesture recognition to the app's chord and audio interactions so users could experiment through movement.",
+      "Iteration: Adapted camera and interface behaviour for landscape use, refined guidance components, and added light and dark landing-screen styles.",
+      "Outcome: Developed an interactive iOS application and uploaded it to TestFlight, demonstrating a practical use of computer vision for gesture-controlled musical interaction.",
+    ],
+    features: [
+      "Live camera preview and Vision hand-pose detection",
+      "Gesture-based chord selection and strumming interactions",
+      "Audio feedback through AVFoundation",
+      "Left-hand support and landscape interaction",
+      "Hand-position and interaction guides",
+    ],
+    dad: "400",
+  },
   {
     id: 1,
     gambar: Proyek1,
@@ -345,41 +463,51 @@ export const listProyek = [
 export const timelineExperience = [
   {
     side: "left",
-    title: "Universitas Jember",
-    subtitle: "Bachelor Degree, Information Technology",
-    date: "Aug 2021 - Jul 2025",
+    title: "Apple Developer Academy @ UC, Jakarta",
+    subtitle: "iOS Development & Product Research, Apprenticeship",
+    date: "March 2026 - Dec 2026",
     skill: [
-      "Algorithms and Programming I, Database System, Object Oriented Programming, UI/UX Design, Web Based Programming, Software Analysis and Design, Mobile Based Programming, Human Computer Interaction, Internship",
+      "Product Research, User Interviews, Observation, Requirements Definition, Swift, SwiftUI, iOS Application Development, UI/UX Design, Problem Solving, Team Collaboration",
     ],
     dad: "100",
   },
   {
     side: "right",
-    title: "Frontend Developer of CTARSA Foundation, detikcom",
+    title: "Universitas Jember",
+    subtitle: "Bachelor's Degree in Information Technology",
+    date: "Aug 2021 - Jul 2025",
+    skill: [
+      "Software Analysis and Design, Algorithms and Programming, Object-Oriented Programming, Database Systems, Mobile Application Development, Human-Computer Interaction, UI/UX Design, Web Programming, Internship",
+    ],
+    dad: "100",
+  },
+  {
+    side: "left",
+    title: "Frontend Developer at CTARSA Foundation, detikcom",
     subtitle: "Certified Internship (MSIB) by Ministry of Education",
     date: "Feb 2024 - Jun 2024",
     skill: [
-      "Frontend Development, UI/UX Design, Project Management, Teamwork, Communication, Problem Solving, Critical Thinking, Time Management",
+      "Feature Development, Frontend Development, UI/UX Design, Problem Solving, Project Management, Teamwork, Communication, Critical Thinking, Time Management",
     ],
     dad: "200",
   },
   {
-    side: "left",
-    title: "Revou x Kampus Merdeka Batch Aug'23",
+    side: "right",
+    title: "RevoU x Kampus Merdeka, August 2023 Cohort",
     subtitle: "Independent Study (SIB) by Ministry of Education",
     date: "Aug 2023 - Dec 2023",
     skill: [
-      "Fullstack Web Development, Frontend Development, Backend Development, Database, Deployment, Project Management, Teamwork, Data Analytics",
+      "Full-Stack Web Development, Frontend Development, Backend Development, Databases, Deployment, Project Management, Team Collaboration, Data Analytics",
     ],
     dad: "300",
   },
   {
-    side: "right",
+    side: "left",
     title: "Laboratory Teaching Assistant",
     subtitle: "Database Laboratory of Computer Science, University of Jember",
     date: "Aug 2022 - Aug 2023",
     skill: [
-      "Database, SQL, MySQL, PostgreSQL, Teamwork, Communication, Problem Solving, Critical Thinking, Time Management",
+      "Database Systems, SQL, MySQL, PostgreSQL, Problem Solving, Communication, Teamwork, Critical Thinking, Time Management",
     ],
     dad: "400",
   },

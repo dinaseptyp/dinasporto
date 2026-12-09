@@ -105,6 +105,7 @@ const Footer = () => {
             <a
               href="https://www.linkedin.com/in/dina-septy-puspayani/"
               target="_blank"
+              rel="noopener noreferrer"
               className="hover:text-blue-400 transition-colors"
             >
               <i className="ri-linkedin-box-fill text-3xl"></i>
@@ -112,6 +113,7 @@ const Footer = () => {
             <a
               href="https://github.com/DinaSeptyP"
               target="_blank"
+              rel="noopener noreferrer"
               className="hover:text-gray-700 dark:hover:text-gray-100 transition-colors"
             >
               <i className="ri-github-fill text-3xl"></i>
